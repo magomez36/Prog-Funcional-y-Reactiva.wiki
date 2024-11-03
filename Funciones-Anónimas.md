@@ -1,4 +1,4 @@
----
+
 
 ### ¿Qué son las funciones anónimas? ###
 
@@ -96,3 +96,5 @@ println(resultado) // Imprime 5
 Las funciones anónimas son útiles para simplificar el código y hacer que sea más legible, especialmente en operaciones que requieren funciones como argumentos.
 
 Las funciones anónimas en Scala permiten un enfoque funcional que mejora la legibilidad y la concisión del código. Es posible usarlas en colecciones, pasarlas como argumentos a otras funciones o incluso crear funciones que devuelven otras funciones. Esta flexibilidad es uno de los puntos fuertes de Scala y su modelo de programación funcional.
+
+---
