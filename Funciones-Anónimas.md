@@ -10,7 +10,7 @@ Las funciones anónimas, también llamadas funciones sin nombre o funciones lamb
 
 Al implementar funciones anónimas en Scala, a tiende depender de varios contextos.
 
-#### Definición Básica
+#### Definición Básica ####
 
 ```scala
 
@@ -19,7 +19,7 @@ println(suma(3, 4)) // Imprime 7
 
 ```
 
-#### Usar en Colecciones
+#### Usar en Colecciones ####
 
 ```scala
 
@@ -29,7 +29,7 @@ println(dobles) // Imprime List(2, 4, 6, 8)
 
 ```
 
-#### Funciones como Parámetros
+#### Funciones como Parámetros ####
 
 ```scala
 
@@ -40,7 +40,7 @@ println(resultado) // Imprime 15
 
 ```
 
-#### Funciones que Retornan Otras Funciones
+#### Funciones que Retornan Otras Funciones ####
 
 ```scala
 
@@ -50,7 +50,7 @@ println(porTres(4)) // Imprime 12
 
 ```
 
-#### Uso en Clases y Objetos
+#### Uso en Clases y Objetos #### 
 
 ```scala
 
@@ -91,7 +91,7 @@ println(resultado) // Imprime 5
 
 ---
 
-### En Resumen ###
+### Resumen ###
 
 Las funciones anónimas son útiles para simplificar el código y hacer que sea más legible, especialmente en operaciones que requieren funciones como argumentos.
 
