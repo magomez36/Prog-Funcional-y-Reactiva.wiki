@@ -1,4 +1,4 @@
----
+
 
 ### ¿Qué son las funciones anónimas? ###
 
@@ -19,13 +19,13 @@ println(suma(3, 4)) // Imprime 7
 
 ```
 
-#### Usar en Colecciones ####
+#### Usar en Listas o Colecciones ####
 
 ```scala
 
-val numeros = List(1, 2, 3, 4)
-val dobles = numeros.map(num => num * 2)
-println(dobles) // Imprime List(2, 4, 6, 8)
+val pares = numeros.filter(num => num % 2 == 0)
+println(pares) // Imprime List(2, 4)
+
 
 ```
 
@@ -72,22 +72,19 @@ println(calc.operar((x, y) => x - y, 10, 5)) // Imprime 5
 
 ```scala
 
-def sumOfSquares(X: Int, y: Int): Int = x*x + y*y
-val sos: (Int, Int) => Int = sumOfSquares
-sos(1, 2)
+def f(n: Int) = (1 to n).product
 
 ```
+La función original recibe un número n y devuelve el producto de todos los números de 1 hasta n.
 
 **Función sin nombre**
 
 ```scala
 
-val sumOfSquares: (Int, Int) => Int = (x: Int, y: Int) => x * x + y * y
-
-val resultado = sumOfSquares(1, 2)
-println(resultado) // Imprime 5
+val f = (n: Int) => (1 to n).product
 
 ```
+La transformación a función anónima mantiene el mismo comportamiento, solo que ahora la función no tiene un nombre explícito, pero sigue funcionando de la misma manera.
 
 ---
 
