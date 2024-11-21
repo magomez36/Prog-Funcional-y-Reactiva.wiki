@@ -6,16 +6,16 @@ By: Manuel Gómez
 
 El método de integración numérica de Simpson 1/3 es una técnica utilizada para aproximar el valor de una integral definida, especialmente cuando no es posible encontrar una solución analítica directa. Es uno de los métodos más comunes en el cálculo numérico debido a su precisión, especialmente cuando se utiliza con intervalos pequeños.
 
-Representacion Matemática de 
+Representacion Matemática del método de Integración númerica de Simpson 1/3
 
 
 
 
 
 ```scala
-
+def integracion(f: (Double) => Double, a: Double, b: Double): Double =
+  (b - a) * (f(a) + 4 * f((a + b) / 2) + f(b)) / 6
 ```
-
 
 ***
 
