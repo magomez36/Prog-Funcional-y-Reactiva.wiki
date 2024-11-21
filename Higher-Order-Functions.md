@@ -32,6 +32,8 @@ def f1(x: Double): Double = (x * -1) * x + 8 * x - 12
 $$\large I = \int_{0}^{2} 3x^2 \ dx \approx 8 $$
 
 ```scala
+import scala.math._
+
 def f2(x: Double): Double = 3*math.pow(x,2)
 ```
 
@@ -41,7 +43,10 @@ def f2(x: Double): Double = 3*math.pow(x,2)
 $$\large I = \int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4) \ dx \approx 3.333 $$
 
 ```scala
+import scala.math._
 
+
+def f3(x: Double): Double = x + 2*(math.pow(x,2)) - math.pow(x,3) + 5*math.pow(x,4)
 ```
 
 ***
@@ -50,7 +55,9 @@ $$\large I = \int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4) \ dx \approx 3.333 $$
 $$\large I = \int_{1}^{2} \frac{2x + 1}{x^2 + x} \ dx \approx 1.09861 $$
 
 ```scala
+import scala.math._
 
+def f4(x: Double): Double = 2*x + 1 / math.pow(x,2) + x
 ```
 
 ***
@@ -59,6 +66,8 @@ $$\large I = \int_{1}^{2} \frac{2x + 1}{x^2 + x} \ dx \approx 1.09861 $$
 $$\large I = \int_{0}^{1} e^x \ dx \approx 1.71828 $$
 
 ```scala
+import scala.math._
+
 def f5(x: Double): Double = exp(x)
 ```
 
@@ -68,6 +77,8 @@ def f5(x: Double): Double = exp(x)
 $$\large I = \int_{2}^{3} \frac{1}{\sqrt{x - 1}} \ dx \approx 0.828427 $$
 
 ```scala
+import scala.math._
+
 def f6(x: Double): Double = 1 / sqrt(x - 1)
 ```
 
@@ -77,7 +88,9 @@ def f6(x: Double): Double = 1 / sqrt(x - 1)
 $$\large I = \int_{0}^{1} \frac{1}{1 + x^2} \ dx \approx 0.785398 $$
 
 ```scala
+import scala.math._
 
+def f7(x: Double): Double = 1 / 1 + math.pow(x,2)
 ```
 
 ***
