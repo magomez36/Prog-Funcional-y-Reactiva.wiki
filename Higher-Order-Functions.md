@@ -12,13 +12,13 @@ Dada una función
 
 $$\large \int_a^b f(x)dx \approx \frac{(b - a)}{6} \left[ f(a) + 4f\left(\bar{x}\right) + f(b) \right] $$
 
-#### Calculo del Error ####
+#### Cálculo del Error ####
 
 Cuando se habla del calculo de error nos referimos al concepto de valor esperado - valor aproximado se refiere a la diferencia entre el valor verdadero (esperado o exacto) de una cantidad y el valor que se obtiene al aproximarlo mediante un método numérico, como el método de Simpson 1/3.
 
 $$\large \lvert \text{valorExacto} - \text{valorAproximado} \rvert $$
 
-**Representación del método de Integración númerica de Simpson 1/3 en scala mediante una función:**
+#### Representación del método de Integración númerica de Simpson 1/3 en scala mediante una función: ####
 
 ```scala
 def integracion(f: (Double) => Double, a: Double, b: Double): Double =
@@ -26,7 +26,22 @@ def integracion(f: (Double) => Double, a: Double, b: Double): Double =
 ```
 1. El tipo de dato que devolvera esta función sera un **Double** o un valor real por la razón de que estamos resolviendo una integral definida para encontrar el area entre dos puntos.
 
-1. Los parámetros que recibe esta función son los siguientes:
+1. Los parámetros que recibe esta función, es una función y dos valores reales (el límite superior y el límite inferior)
+
+#### Representación del cálculo del Error en scala mediante una función: ####
+
+```scala
+def calcError(vExacto: Double, vAproximado: Double): Double = vExacto - vAproximado
+```
+
+Esta función permite evaluar la precisión de métodos numéricos y ajustar parámetros como el tamaño del intervalo o el número de subintervalos para minimizar el error. La función unicamente recibira dos parámetros los cuales seran:
+
+* El valor Exacto, nos referimos al valor esperado
+
+#### Su Interpretación ####
+
+* Si el valor aproximado es cercano al valor esperado, el error absoluto será pequeño.
+* Un error absoluto o relativo significativo puede indicar que el método de aproximación no fue adecuado, tal vez debido a un intervalo grande, una función compleja, o un número insuficiente de subintervalos 
 
 ***
 
