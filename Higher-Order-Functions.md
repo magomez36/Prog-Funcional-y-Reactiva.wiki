@@ -10,32 +10,42 @@ Representacion Matemática de
 
 ```scala
 
-
-
 ```
 
 
 ***
 
-1.
+#### Ejemplo 1
 $$\large I = \int_{3}^{5} (-x^2 + 8x - 12) \ dx \approx 7.33 $$
 
-2.
+***
+
+#### Ejemplo 2
 $$\large I = \int_{0}^{2} 3x^2 \ dx \approx 8 $$
 
-3.
+***
+
+#### Ejemplo 3
 $$\large I = \int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4) \ dx \approx 3.333 $$
 
-4.
+***
+
+#### Ejemplo 4
 $$\large I = \int_{1}^{2} \frac{2x + 1}{x^2 + x} \ dx \approx 1.09861 $$
 
-5.
+***
+
+#### Ejemplo 5
 $$\large I = \int_{0}^{1} e^x \ dx \approx 1.71828 $$
 
-6.
+***
+
+#### Ejemplo 6
 $$\large I = \int_{2}^{3} \frac{1}{\sqrt{x - 1}} \ dx \approx 0.828427 $$
 
-7.
+***
+
+#### Ejemplo 7
 $$\large I = \int_{0}^{1} \frac{1}{1 + x^2} \ dx \approx 0.785398 $$
 
 ***
