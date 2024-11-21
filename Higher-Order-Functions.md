@@ -30,7 +30,7 @@ def f1(x: Double): Double = (x * -1) * x + 8 * x - 12
 $$\large I = \int_{0}^{2} 3x^2 \ dx \approx 8 $$
 
 ```scala
-
+def f2(x: Double): Double = 3*math.pow(x,2)
 ```
 
 ***
@@ -57,7 +57,7 @@ $$\large I = \int_{1}^{2} \frac{2x + 1}{x^2 + x} \ dx \approx 1.09861 $$
 $$\large I = \int_{0}^{1} e^x \ dx \approx 1.71828 $$
 
 ```scala
-
+def f5(x: Double): Double = exp(x)
 ```
 
 ***
@@ -66,7 +66,7 @@ $$\large I = \int_{0}^{1} e^x \ dx \approx 1.71828 $$
 $$\large I = \int_{2}^{3} \frac{1}{\sqrt{x - 1}} \ dx \approx 0.828427 $$
 
 ```scala
-
+def f6(x: Double): Double = 1 / sqrt(x - 1)
 ```
 
 ***
