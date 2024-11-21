@@ -19,7 +19,7 @@ Representacion Matemática de
 $$\large I = \int_{3}^{5} (-x^2 + 8x - 12) \ dx \approx 7.33 $$
 
 ```scala
-
+def f1(x: Double): Double = (x * -1) * x + 8 * x - 12
 ```
 
 ***
