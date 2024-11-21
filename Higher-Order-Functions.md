@@ -1,6 +1,39 @@
+
+
+El método de integración numérica de Simpson 1/3 es una técnica utilizada para aproximar el valor de una integral definida, especialmente cuando no es posible encontrar una solución analítica directa. Es uno de los métodos más comunes en el cálculo numérico debido a su precisión, especialmente cuando se utiliza con intervalos pequeños.
+
+Representacion Matemática de 
+
+
+
+```scala
+
+
+
+```
+
+
 ***
 
+1.
+$$\Huge I = \int_{3}^{5} (-x^2 + 8x - 12) \ dx \approx 7.33 $$
 
+2.
+$$\Huge I = \int_{0}^{2} 3x^2 \ dx \approx 8 $$
 
+3.
+$$\Huge I = \int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4) \ dx \approx 3.333 $$
+
+4.
+$$\Huge I = \int_{1}^{2} \frac{2x + 1}{x^2 + x} \ dx \approx 1.09861 $$
+
+5.
+$$\Huge I = \int_{0}^{1} e^x \ dx \approx 1.71828 $$
+
+6.
+$$\Huge I = \int_{2}^{3} \frac{1}{\sqrt{x - 1}} \ dx \approx 0.828427 $$
+
+7.
+$$\Huge I = \int_{0}^{1} \frac{1}{1 + x^2} \ dx \approx 0.785398 $$
 
 ***
