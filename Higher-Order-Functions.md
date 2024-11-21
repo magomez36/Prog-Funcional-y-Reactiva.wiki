@@ -10,6 +10,8 @@ Representacion Matemática de
 
 
 
+
+
 ```scala
 
 ```
