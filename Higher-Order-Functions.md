@@ -6,16 +6,27 @@ By: Manuel Gómez
 
 El método de integración numérica de Simpson 1/3 es una técnica utilizada para aproximar el valor de una integral definida, especialmente cuando no es posible encontrar una solución analítica directa. Es uno de los métodos más comunes en el cálculo numérico debido a su precisión, especialmente cuando se utiliza con intervalos pequeños.
 
-Representacion Matemática del método de Integración númerica de Simpson 1/3
+#### Representacion Matemática del método de Integración númerica de Simpson 1/3 ####
+Dada una función 
+𝑓(𝑥) f(x) que se desea integrar en un intervalo [𝑎,𝑏], el método de Simpson 1/3 requiere que el intervalo se divida en un número par de subintervalos. La fórmula es:
 
+$$\large \int_a^b f(x)dx \approx \frac{(b - a)}{6} \left[ f(a) + 4f\left(\bar{x}\right) + f(b) \right] $$
 
+#### Calculo del Error ####
 
+Cuando se habla del calculo de error nos referimos al concepto de valor esperado - valor aproximado se refiere a la diferencia entre el valor verdadero (esperado o exacto) de una cantidad y el valor que se obtiene al aproximarlo mediante un método numérico, como el método de Simpson 1/3.
 
+$$\large \lvert \text{valorExacto} - \text{valorAproximado} \rvert $$
+
+**Representación del método de Integración númerica de Simpson 1/3 en scala mediante una función:**
 
 ```scala
 def integracion(f: (Double) => Double, a: Double, b: Double): Double =
   (b - a) * (f(a) + 4 * f((a + b) / 2) + f(b)) / 6
 ```
+1. El tipo de dato que devolvera esta función sera un **Double** o un valor real por la razón de que estamos resolviendo una integral definida para encontrar el area entre dos puntos.
+
+1. Los parámetros que recibe esta función son los siguientes:
 
 ***
 
@@ -23,7 +34,9 @@ def integracion(f: (Double) => Double, a: Double, b: Double): Double =
 $$\large I = \int_{3}^{5} (-x^2 + 8x - 12) \ dx \approx 7.33 $$
 
 ```scala
-def f1(x: Double): Double = (x * -1) * x + 8 * x - 12
+import scala.math._
+
+def f1(x: Double): Double = -math.pow(x, 2) + 8 * x - 12
 ```
 
 ***
@@ -44,7 +57,6 @@ $$\large I = \int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4) \ dx \approx 3.333 $$
 
 ```scala
 import scala.math._
-
 
 def f3(x: Double): Double = x + 2*(math.pow(x,2)) - math.pow(x,3) + 5*math.pow(x,4)
 ```
