@@ -1,3 +1,5 @@
+By: Manuel Gómez
+
 ***
 
 ### Aplicando Funciones de Orden Superior con el método de Integración númerica de Simpson 1/3
