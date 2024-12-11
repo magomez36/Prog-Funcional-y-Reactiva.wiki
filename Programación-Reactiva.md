@@ -14,9 +14,9 @@ By: Manuel Alberto Gómez Vásquez
 
 ***
 
-### Ventajas ###
+## Ventajas ##
 
-### Desventajas ###
+## Desventajas ##
 
 ***
 
@@ -25,5 +25,9 @@ By: Manuel Alberto Gómez Vásquez
 ***
 
 ## Operadores ##
+
+***
+
+## En Resumen ##
 
 ***
