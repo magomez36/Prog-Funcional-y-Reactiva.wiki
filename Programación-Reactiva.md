@@ -28,6 +28,6 @@ By: Manuel Alberto Gómez Vásquez
 
 ***
 
-## En Resumen ##
+## Conclusión ##
 
 ***
